@@ -1,6 +1,176 @@
 {
-  "lastUpdated": "2026-11-27T18:00:09.910833+00:00",
+  "lastUpdated": "2026-11-28T16:45:18.328877+00:00",
   "articles": [
+    {
+      "id": "0b3b0c708b36",
+      "title": "Claude sabotaging ML research tasks?",
+      "summary": "Score: 753 points",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-27T08:28:08+00:00",
+      "scrapedAt": "2026-11-28T16:44:32.784998+00:00"
+    },
+    {
+      "id": "5eac830087b3",
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "summary": "Score: 4 points",
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T15:48:05+00:00",
+      "scrapedAt": "2026-11-28T16:44:32.639184+00:00"
+    },
+    {
+      "id": "fb4a3e615b0c",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "summary": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)<p>Runnin",
+      "url": "https://fleetlayer.ai/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T08:37:09+00:00",
+      "scrapedAt": "2026-11-28T16:44:32.450872+00:00"
+    },
+    {
+      "id": "8f606a0a5199",
+      "title": "If AI takes every job who will buy things?",
+      "summary": "Score: 29 points",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T16:09:11+00:00",
+      "scrapedAt": "2026-11-28T16:44:32.234658+00:00"
+    },
+    {
+      "id": "9de8784bc541",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "summary": "Score: 622 points",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-27T19:31:01+00:00",
+      "scrapedAt": "2026-11-28T16:44:32.094446+00:00"
+    },
+    {
+      "id": "ad63488950df",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "summary": "Score: 494 points",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-25T15:16:53+00:00",
+      "scrapedAt": "2026-11-28T16:44:31.426956+00:00"
+    },
+    {
+      "id": "5f5cc23b7cd1",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "summary": "Score: 232 points",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-24T18:10:45+00:00",
+      "scrapedAt": "2026-11-28T16:44:31.178852+00:00"
+    },
+    {
+      "id": "f31ef9b43ca8",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "Score: 35 points",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T14:09:39+00:00",
+      "scrapedAt": "2026-11-28T16:44:31.074107+00:00"
+    },
+    {
+      "id": "2db2dbaeed8c",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "Score: 121 points",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T11:57:04+00:00",
+      "scrapedAt": "2026-11-28T16:44:31.001161+00:00"
+    },
+    {
+      "id": "d09e8118739d",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "summary": "Score: 420 points",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T10:37:40+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.931052+00:00"
+    },
+    {
+      "id": "87d5fd7edaca",
+      "title": "Jensen Huang Is Back as Nvidia CEO",
+      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
+      "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-11-23T14:27:35+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.689668+00:00"
+    },
+    {
+      "id": "04558401faec",
+      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
+      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
+      "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-11-23T17:52:56+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.689631+00:00"
+    },
+    {
+      "id": "8d2fedfb5ff5",
+      "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
+      "summary": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
+      "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-11-24T10:15:00+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.689597+00:00"
+    },
+    {
+      "id": "9df047b191f8",
+      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
+      "summary": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
+      "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-11-24T10:45:00+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.689560+00:00"
+    },
+    {
+      "id": "d3778604bcc7",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "scrapedAt": "2026-11-28T16:44:30.092191+00:00"
+    },
+    {
+      "id": "7121ba7c9173",
+      "title": "Combatting adversarial distillation",
+      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-20T10:00:00+00:00",
+      "scrapedAt": "2026-11-28T16:44:29.991478+00:00"
+    },
+    {
+      "id": "b86580389642",
+      "title": "The most misunderstood graph in AI just got a major update",
+      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t",
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-20T18:15:15+00:00",
+      "scrapedAt": "2026-11-28T16:44:29.176767+00:00"
+    },
     {
       "id": "8b362bcfc1a0",
       "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
@@ -1209,206 +1379,6 @@
       "category": "product",
       "publishedAt": "2026-11-21T21:37:10+00:00",
       "scrapedAt": "2026-11-22T16:05:46.854562+00:00"
-    },
-    {
-      "id": "b44ab066f64c",
-      "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applicati",
-      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T13:50:19-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.911033+00:00"
-    },
-    {
-      "id": "233360398ca6",
-      "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-      "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit , a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mah",
-      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T09:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.910787+00:00"
-    },
-    {
-      "id": "3f8dc1fbea0d",
-      "title": "Can Anthropic afford to put safety first?",
-      "summary": "Today, I’m talking with Hayden Field, The Verge ’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public",
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T10:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.910427+00:00"
-    },
-    {
-      "id": "eaf938992fcf",
-      "title": "Auditing Learned Dynamics in Weather Models",
-      "summary": "arXiv:2611.25119v1 Announce Type: new Abstract: Learned weather models are experimentally accessible computational systems whose internal representations can be inspected and manipulated. Using sparse",
-      "url": "https://arxiv.org/abs/2611.25119",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.744195+00:00"
-    },
-    {
-      "id": "d71457c3b6a8",
-      "title": "Fast and Memory-Light Evaluation of Density-Based Clusterings with the DISCO Index in R",
-      "summary": "arXiv:2611.25114v1 Announce Type: new Abstract: DISCO is a recent internal cluster validity index for density-based clustering that, unlike earlier indices, also evaluates the quality of noise labels.",
-      "url": "https://arxiv.org/abs/2611.25114",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.744148+00:00"
-    },
-    {
-      "id": "22ac644216cc",
-      "title": "Long-Range Video Presentation Attack Detection: A Three-Class Benchmark Across 1-100 m and Two Sensor Types",
-      "summary": "arXiv:2611.25108v1 Announce Type: new Abstract: Face presentation attack detection (PAD) systems deployed in border control and airport surveillance are constrained by a critical assumption: subjects ",
-      "url": "https://arxiv.org/abs/2611.25108",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.744095+00:00"
-    },
-    {
-      "id": "7a1b9a6c9920",
-      "title": "HapBO: Harnessed $\\alpha$-$\\pi$ Bayesian Optimization via Expert Natural Language Priors",
-      "summary": "arXiv:2611.25100v1 Announce Type: new Abstract: Bayesian Optimization (BO) can be substantially more sample-efficient when informed by prior knowledge about the problem. In practice, however, such kno",
-      "url": "https://arxiv.org/abs/2611.25100",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.744043+00:00"
-    },
-    {
-      "id": "18a91f4c3edc",
-      "title": "Near-Quadratic Sample Compression for All VC Classes",
-      "summary": "arXiv:2611.25011v1 Announce Type: new Abstract: The sample compression conjecture is a longstanding open problem in learning theory, originating in the work of Littlestone and Warmuth in the 1980s. At",
-      "url": "https://arxiv.org/abs/2611.25011",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743988+00:00"
-    },
-    {
-      "id": "bd3f4a0bb2db",
-      "title": "On the Impact of Feature Reduction Techniques on Adversarial Attacks",
-      "summary": "arXiv:2611.25004v1 Announce Type: new Abstract: Adversarial attacks have posed significant threats to machine learning models by exploiting their inherent vulnerabilities. Researchers have established",
-      "url": "https://arxiv.org/abs/2611.25004",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743945+00:00"
-    },
-    {
-      "id": "e78c9e48a57f",
-      "title": "A Model of Diverse Sampling from Language Models",
-      "summary": "arXiv:2611.25003v1 Announce Type: new Abstract: Language models often produce high-quality individual samples but poor sets, with repeated samples clustering around the same semantic modes. We formali",
-      "url": "https://arxiv.org/abs/2611.25003",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743891+00:00"
-    },
-    {
-      "id": "24de3f106c2d",
-      "title": "Density Feedback Control for Transferability of Generative Sparse Adversarial Attacks",
-      "summary": "arXiv:2611.25001v1 Announce Type: new Abstract: Generator-based sparse adversarial attacks train encoder--decoder networks to produce transferable sparse perturbations for black-box robustness evaluat",
-      "url": "https://arxiv.org/abs/2611.25001",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743844+00:00"
-    },
-    {
-      "id": "d04f797c0c36",
-      "title": "Watch Where You Linearize: Predicting and Correcting Model-Merging Interference",
-      "summary": "arXiv:2611.25000v1 Announce Type: new Abstract: Model merging combines separately fine-tuned models by adding their task vectors to a shared backbone. Interference is typically assessed only after con",
-      "url": "https://arxiv.org/abs/2611.25000",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743789+00:00"
-    },
-    {
-      "id": "725253bdc71e",
-      "title": "PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction",
-      "summary": "arXiv:2611.24999v1 Announce Type: new Abstract: Understanding how stable psychometric traits and time-varying states jointly inform behavior is an important problem in computational behavioral science",
-      "url": "https://arxiv.org/abs/2611.24999",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-11-21T00:00:00-05:00",
-      "scrapedAt": "2026-11-21T15:59:57.743715+00:00"
-    },
-    {
-      "id": "cc04f916f5cb",
-      "title": "Chips can survive the space environment — can their financing?",
-      "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T17:40:01+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.328013+00:00"
-    },
-    {
-      "id": "f509e696672e",
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T19:32:08+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.327980+00:00"
-    },
-    {
-      "id": "cc0a4dad659b",
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T19:53:41+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.327935+00:00"
-    },
-    {
-      "id": "3c753634dc1f",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.215057+00:00"
-    },
-    {
-      "id": "c2d364619a44",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-20T00:00:00+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.215022+00:00"
-    },
-    {
-      "id": "7121ba7c9173",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-20T10:00:00+00:00",
-      "scrapedAt": "2026-11-21T15:59:57.214977+00:00"
-    },
-    {
-      "id": "b86580389642",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T18:15:15+00:00",
-      "scrapedAt": "2026-11-21T15:59:56.475573+00:00"
     }
   ]
 }
