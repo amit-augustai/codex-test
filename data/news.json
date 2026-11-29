@@ -1,6 +1,136 @@
 {
-  "lastUpdated": "2026-11-28T16:45:18.328877+00:00",
+  "lastUpdated": "2026-11-29T16:51:28.352294+00:00",
   "articles": [
+    {
+      "id": "d21818c819d3",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "summary": "Score: 69 points",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-26T21:08:12+00:00",
+      "scrapedAt": "2026-11-29T16:50:53.607074+00:00"
+    },
+    {
+      "id": "61f21c09a805",
+      "title": "AI wiki clones are hurting your favourite wiki",
+      "summary": "Score: 13 points",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-29T08:25:26+00:00",
+      "scrapedAt": "2026-11-29T16:50:53.258769+00:00"
+    },
+    {
+      "id": "a0b316801db5",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "summary": "Score: 388 points",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-29T08:41:43+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.714203+00:00"
+    },
+    {
+      "id": "8148c3dcc18f",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "summary": "Score: 79 points",
+      "url": "https://pequalnp.com/pnp",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-29T13:43:04+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.545737+00:00"
+    },
+    {
+      "id": "6cd974416386",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "summary": "Score: 529 points",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-28T20:07:37+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.425565+00:00"
+    },
+    {
+      "id": "fe8efe20376f",
+      "title": "Optimizing Rustc's next trait solver",
+      "summary": "Score: 191 points",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-25T13:23:58+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.348903+00:00"
+    },
+    {
+      "id": "5e015a2248d3",
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "summary": "Score: 6 points",
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-26T05:14:09+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.233929+00:00"
+    },
+    {
+      "id": "79daecd850da",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "summary": "Score: 46 points",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-29T11:37:24+00:00",
+      "scrapedAt": "2026-11-29T16:50:52.120259+00:00"
+    },
+    {
+      "id": "20fe8b50cff1",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "summary": "Score: 131 points",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-11-29T08:37:49+00:00",
+      "scrapedAt": "2026-11-29T16:50:51.973250+00:00"
+    },
+    {
+      "id": "fe0929ed6a70",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-11-28T13:54:58-05:00",
+      "scrapedAt": "2026-11-29T16:50:51.282727+00:00"
+    },
+    {
+      "id": "e4d613bdad90",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-28T17:46:47+00:00",
+      "scrapedAt": "2026-11-29T16:50:50.801815+00:00"
+    },
+    {
+      "id": "68423e5cf564",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "scrapedAt": "2026-11-29T16:50:50.801768+00:00"
+    },
+    {
+      "id": "fbd59acf27cc",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-29T15:36:00+00:00",
+      "scrapedAt": "2026-11-29T16:50:50.801707+00:00"
+    },
     {
       "id": "0b3b0c708b36",
       "title": "Claude sabotaging ML research tasks?",
@@ -1179,206 +1309,6 @@
       "category": "product",
       "publishedAt": "2026-11-23T17:36:08+00:00",
       "scrapedAt": "2026-11-23T19:59:47.080338+00:00"
-    },
-    {
-      "id": "7b9e1ba91022",
-      "title": "The Jensen Huang Blast Radius Has Hit His Favorite Restaurants",
-      "summary": "In Taiwan, some food vendors are distancing themselves from Nvidia’s former CEO. Others stand by him. “It’s not as if he killed someone or set something on fire,” says one shop owner.",
-      "url": "https://www.wired.com/story/jensen-huangs-favorite-restaurants-are-caught-up-in-his-scandals-too/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-19T20:34:17+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382704+00:00"
-    },
-    {
-      "id": "59959673c5cf",
-      "title": "What’s With All These Outages?",
-      "summary": "This week on “Uncanny Valley,” we discuss the outages that have swept digital life over the past week, where new money from Anthropic’s IPO is going, and the AI chip world post-Jensen Huang.",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-19T21:57:01+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382661+00:00"
-    },
-    {
-      "id": "365824f94beb",
-      "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-      "summary": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allie",
-      "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T07:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382618+00:00"
-    },
-    {
-      "id": "88f795f2e93d",
-      "title": "Regular Tech Bros Are Worried About Honeypots",
-      "summary": "The Jensen Huang scandal is the latest fuel for dating anxieties among newly rich and powerful tech workers.",
-      "url": "https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T11:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382574+00:00"
-    },
-    {
-      "id": "70fe6a2194f4",
-      "title": "Muse Is Unleashing a World of Pettiness on Instagram",
-      "summary": "Meta’s AI assistant can track and unfollow Instagram users who don’t follow you back—and some people are taking full advantage.",
-      "url": "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T12:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382534+00:00"
-    },
-    {
-      "id": "8ebf90d0cb99",
-      "title": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
-      "summary": "Amid allegations of multiple affairs, including with a direct report and an alleged Chinese intelligence asset, sources tell WIRED the Nvidia board’s main issue was the former CEO’s “lack of candor.”",
-      "url": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T19:52:21+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382491+00:00"
-    },
-    {
-      "id": "8685c65c5c02",
-      "title": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop",
-      "summary": "The blockbuster game makes no secret of its contempt for law enforcement. Real police departments using it to recruit new members and scold the public apparently didn’t get the memo.",
-      "url": "https://www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T23:24:02+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382442+00:00"
-    },
-    {
-      "id": "aea9da50e144",
-      "title": "The Outages Are Just Getting Started",
-      "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell.",
-      "url": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T13:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382389+00:00"
-    },
-    {
-      "id": "9315ed20f1b1",
-      "title": "Banks Have Had It Up to Here With Your AI Agent",
-      "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-22T11:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:47.382329+00:00"
-    },
-    {
-      "id": "7d707173f41f",
-      "title": "A brief history of Nvidia’s recent stock fluctuations",
-      "summary": "Traders work on the floor of the New York Stock Exchange during morning trading on November 18, 2026 in New York City. | Image: Getty Images \"We've got this,\" Colette Kress, interim CEO of Nvidia, sai",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-19T16:59:35-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.259761+00:00"
-    },
-    {
-      "id": "21b44fd34fd3",
-      "title": "Apple is hiring engineers to build its own AI agent",
-      "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a now-removed j",
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-19T17:31:41-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.259504+00:00"
-    },
-    {
-      "id": "da5d0e942173",
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "summary": "Signal users on iOS will see this option to toggle blocking screenshots and preventing Siri AI from scanning on-screen content. | Image: Signal Signal is restricting the ability to take screenshots on",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T07:30:47-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.259152+00:00"
-    },
-    {
-      "id": "47b9ea6e03a0",
-      "title": "The week everything fell apart",
-      "summary": "There was a dayslong Outlook outage . A nationwide ground stop for only the second time in 25 years. Banks seemed to suddenly stop working . Even iCloud couldn't stay up and running . This week, it fe",
-      "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T09:06:59-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.258928+00:00"
-    },
-    {
-      "id": "e7bc21e40b78",
-      "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "summary": "Anthropic went public on November 19th, 2026. | Photo: Getty Images Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult p",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T11:34:13-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.258615+00:00"
-    },
-    {
-      "id": "0a2e9e2641fc",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T15:03:37-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.250347+00:00"
-    },
-    {
-      "id": "564b8081b7bd",
-      "title": "The vibe-coding revolution is coming to all the gadgets",
-      "summary": "This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce . The Stepback arrives in our subscrib",
-      "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-22T08:00:00-05:00",
-      "scrapedAt": "2026-11-22T16:05:47.249902+00:00"
-    },
-    {
-      "id": "6b65b8b30d40",
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T16:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:46.854731+00:00"
-    },
-    {
-      "id": "f9419135fce5",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T17:00:00+00:00",
-      "scrapedAt": "2026-11-22T16:05:46.854680+00:00"
-    },
-    {
-      "id": "6572e082b901",
-      "title": "A tale of two Nvidias",
-      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T21:07:42+00:00",
-      "scrapedAt": "2026-11-22T16:05:46.854631+00:00"
-    },
-    {
-      "id": "f8ce89f0a31b",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-21T21:37:10+00:00",
-      "scrapedAt": "2026-11-22T16:05:46.854562+00:00"
     }
   ]
 }
