@@ -1,6 +1,210 @@
 {
-  "lastUpdated": "2026-11-29T16:51:28.352294+00:00",
+  "lastUpdated": "2026-11-30T21:03:33.223874+00:00",
   "articles": [
+    {
+      "id": "090b7bccd051",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T15:05:53+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905911+00:00"
+    },
+    {
+      "id": "68cb453f0cfe",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T15:45:19+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905860+00:00"
+    },
+    {
+      "id": "ca4c7e16ac51",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T15:59:45+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905808+00:00"
+    },
+    {
+      "id": "e4fb80341473",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T16:15:45+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905752+00:00"
+    },
+    {
+      "id": "f3d15cb1efc4",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T16:44:41+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905695+00:00"
+    },
+    {
+      "id": "24b907e80d48",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905637+00:00"
+    },
+    {
+      "id": "acd6906d6a9a",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T20:09:28+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.905559+00:00"
+    },
+    {
+      "id": "4201990503e1",
+      "title": "Connected intelligence for in-house legal",
+      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get ",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.777734+00:00"
+    },
+    {
+      "id": "421841b9f134",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.777348+00:00"
+    },
+    {
+      "id": "a7cf6815d7e0",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.777269+00:00"
+    },
+    {
+      "id": "918119b97d22",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.777178+00:00"
+    },
+    {
+      "id": "3e4a4b87c34f",
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "summary": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-16T14:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.021862+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "5353a3c7ac17",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-23T17:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.021606+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "c3ddc87ba3ca",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-30T15:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.021496+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "7304733235c1",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:34.021469+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "e3357160a21f",
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Before going public last week, Anthropic named the possibilit",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-23T17:36:08+00:00",
+      "scrapedAt": "2026-11-30T21:02:33.689453+00:00"
+    },
+    {
+      "id": "4a3bdb0d97b3",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which explored how AI was fundamentally changing science. The resulting b",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T10:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:33.685366+00:00"
+    },
+    {
+      "id": "bfff920f04f8",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is g",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T13:00:00+00:00",
+      "scrapedAt": "2026-11-30T21:02:33.683722+00:00"
+    },
+    {
+      "id": "131a2d558afc",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . A fronti",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T16:40:30+00:00",
+      "scrapedAt": "2026-11-30T21:02:33.681939+00:00"
+    },
+    {
+      "id": "da7d7209858f",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a conference in the UK’s Houses of Parliament last week, T",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-30T18:19:07+00:00",
+      "scrapedAt": "2026-11-30T21:02:33.680452+00:00"
+    },
     {
       "id": "d21818c819d3",
       "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
@@ -1107,208 +1311,6 @@
       "category": "product",
       "publishedAt": "2026-11-24T15:15:16+00:00",
       "scrapedAt": "2026-11-24T19:26:08.222075+00:00"
-    },
-    {
-      "id": "5c8f8690443c",
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "summary": "arXiv:2611.26722v1 Announce Type: new Abstract: To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fund",
-      "url": "https://arxiv.org/abs/2611.26722",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-23T00:00:00-05:00",
-      "scrapedAt": "2026-11-23T19:59:48.725346+00:00"
-    },
-    {
-      "id": "b84fd6411264",
-      "title": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
-      "summary": "arXiv:2611.26717v1 Announce Type: new Abstract: Synthesizing relational training data such as knowledge graphs with a large language model typically emits structured objects one at a time, which keeps",
-      "url": "https://arxiv.org/abs/2611.26717",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-23T00:00:00-05:00",
-      "scrapedAt": "2026-11-23T19:59:48.725217+00:00"
-    },
-    {
-      "id": "fec02ded2ed3",
-      "title": "Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams",
-      "summary": "arXiv:2611.26663v1 Announce Type: new Abstract: Generative AI has improved individual productivity, but whether adding a plurality of AI partners helps or hurts remains open. We crossed AI partnership",
-      "url": "https://arxiv.org/abs/2611.26663",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-23T00:00:00-05:00",
-      "scrapedAt": "2026-11-23T19:59:48.725075+00:00"
-    },
-    {
-      "id": "772a602107ca",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-22T21:14:07+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364516+00:00"
-    },
-    {
-      "id": "ca5d392ce76c",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T01:25:53+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364451+00:00"
-    },
-    {
-      "id": "00a5cf6a18e4",
-      "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-      "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T14:21:59+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364388+00:00"
-    },
-    {
-      "id": "15da0cbca7e4",
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T14:43:03+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364323+00:00"
-    },
-    {
-      "id": "910818793cbe",
-      "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-      "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-      "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T15:04:01+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364253+00:00"
-    },
-    {
-      "id": "a3bc43bbd8d5",
-      "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-      "summary": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC.",
-      "url": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T16:39:10+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364186+00:00"
-    },
-    {
-      "id": "236394fc6702",
-      "title": "Jensen Huang isn’t out of the woods yet",
-      "summary": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement.",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T16:57:40+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364116+00:00"
-    },
-    {
-      "id": "e483a8800952",
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T17:14:23+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.364046+00:00"
-    },
-    {
-      "id": "4eec8977b6a9",
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T18:12:22+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.363971+00:00"
-    },
-    {
-      "id": "389c89635cfd",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T19:14:46+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.363887+00:00"
-    },
-    {
-      "id": "d2fc1e262b4c",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-22T00:00:00+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.305618+00:00"
-    },
-    {
-      "id": "4201990503e1",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get ",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
-      "scrapedAt": "2026-11-23T19:59:48.305530+00:00"
-    },
-    {
-      "id": "3e4a4b87c34f",
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "summary": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-16T14:00:00+00:00",
-      "scrapedAt": "2026-11-23T19:59:47.534141+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "5353a3c7ac17",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-23T17:00:00+00:00",
-      "scrapedAt": "2026-11-23T19:59:47.533770+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "0f553794f8a7",
-      "title": "Building AI that can work across the enterprise",
-      "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Orga",
-      "url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-16T13:00:00+00:00",
-      "scrapedAt": "2026-11-23T19:59:47.094593+00:00"
-    },
-    {
-      "id": "78c3bdf8c94d",
-      "title": "Building trustworthy AI by fencing it in, not predicting it",
-      "summary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send message",
-      "url": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-16T16:04:28+00:00",
-      "scrapedAt": "2026-11-23T19:59:47.087753+00:00"
-    },
-    {
-      "id": "e3357160a21f",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Before going public last week, Anthropic named the possibilit",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T17:36:08+00:00",
-      "scrapedAt": "2026-11-23T19:59:47.080338+00:00"
     }
   ]
 }
