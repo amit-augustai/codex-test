@@ -1,6 +1,208 @@
 {
-  "lastUpdated": "2026-11-30T21:03:33.223874+00:00",
+  "lastUpdated": "2026-12-02T05:36:04.126059+00:00",
   "articles": [
+    {
+      "id": "e571133124a7",
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineer",
+      "url": "https://arxiv.org/abs/2611.38092",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-02T00:00:00-05:00",
+      "scrapedAt": "2026-12-02T05:35:09.194307+00:00"
+    },
+    {
+      "id": "1d4cb20678e4",
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "summary": "arXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet exist",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-02T00:00:00-05:00",
+      "scrapedAt": "2026-12-02T05:35:09.194132+00:00"
+    },
+    {
+      "id": "1905a766bd67",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T17:15:52+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370407+00:00"
+    },
+    {
+      "id": "0d34e84f0c9b",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T17:45:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370340+00:00"
+    },
+    {
+      "id": "756cb3c09786",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T18:59:25+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370246+00:00"
+    },
+    {
+      "id": "1b420c75be6e",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T20:11:18+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370172+00:00"
+    },
+    {
+      "id": "4fe9699e4353",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T20:16:23+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370106+00:00"
+    },
+    {
+      "id": "f9e175df42f0",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T20:50:04+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.370039+00:00"
+    },
+    {
+      "id": "4dc1d6527b98",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T21:21:29+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.369971+00:00"
+    },
+    {
+      "id": "d9c43f37e4f2",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.369899+00:00"
+    },
+    {
+      "id": "76e1742b8cf8",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.369829+00:00"
+    },
+    {
+      "id": "ae7a00631119",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T23:45:58+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.369747+00:00"
+    },
+    {
+      "id": "4dc6c6490d75",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-23T21:20:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.282334+00:00"
+    },
+    {
+      "id": "a9a14baf8353",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-01T16:30:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:08.281664+00:00"
+    },
+    {
+      "id": "235a458842bc",
+      "title": "Put Gemini to work for you",
+      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-17T17:00:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.586548+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "3cb7380077d7",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "summary": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-24T16:00:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.586199+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "3525699842eb",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which com",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T10:25:16+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.321623+00:00"
+    },
+    {
+      "id": "1dc831bda624",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is ad",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T12:00:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.320588+00:00"
+    },
+    {
+      "id": "a2ed34448d00",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and s",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T13:00:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.319291+00:00"
+    },
+    {
+      "id": "3a73377aa4a3",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-01T15:00:00+00:00",
+      "scrapedAt": "2026-12-02T05:35:07.318179+00:00"
+    },
     {
       "id": "090b7bccd051",
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
@@ -1109,208 +1311,6 @@
       "category": "product",
       "publishedAt": "2026-11-25T10:00:00+00:00",
       "scrapedAt": "2026-11-25T18:32:57.943123+00:00"
-    },
-    {
-      "id": "7959e52dd5ae",
-      "title": "torchtsetlin: Fast, Interpretable Tsetlin Machines for PyTorch",
-      "summary": "arXiv:2611.28195v1 Announce Type: new Abstract: The Tsetlin machine learns propositional rules with teams of Tsetlin automata that are driven by reward and penalty rather than gradients, so its models",
-      "url": "https://arxiv.org/abs/2611.28195",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00-05:00",
-      "scrapedAt": "2026-11-24T19:26:09.999215+00:00"
-    },
-    {
-      "id": "8fb4a84f2fd0",
-      "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
-      "summary": "arXiv:2611.28185v1 Announce Type: new Abstract: Remote photoplethysmography (rPPG) is usually benchmarked by one heart rate per video, a figure that hides the short windows in which a tele-consultatio",
-      "url": "https://arxiv.org/abs/2611.28185",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00-05:00",
-      "scrapedAt": "2026-11-24T19:26:09.999060+00:00"
-    },
-    {
-      "id": "b23fe2325ee9",
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T21:47:41+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.229133+00:00"
-    },
-    {
-      "id": "a42ef673b6ac",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T22:02:05+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.229070+00:00"
-    },
-    {
-      "id": "fc410e023e94",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T22:05:50+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228998+00:00"
-    },
-    {
-      "id": "de3bc194ca87",
-      "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-      "summary": "Amazon’s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-      "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T15:51:07+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228932+00:00"
-    },
-    {
-      "id": "b6d56875ce7b",
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "summary": "While other social platforms have focused on restricting teens' access to AI chatbots, Pinterest is addressing the AI content filling their feeds.",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T16:02:37+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228860+00:00"
-    },
-    {
-      "id": "a5613aba9d10",
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "summary": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T16:10:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228790+00:00"
-    },
-    {
-      "id": "70e4e668b444",
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated.",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T16:46:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228718+00:00"
-    },
-    {
-      "id": "6e7150d9caf7",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T17:00:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228634+00:00"
-    },
-    {
-      "id": "281e7b0eb8a2",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T18:02:59+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228557+00:00"
-    },
-    {
-      "id": "d52b76df83c9",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T18:30:42+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.228463+00:00"
-    },
-    {
-      "id": "a082949f03d8",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-23T08:00:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.155484+00:00"
-    },
-    {
-      "id": "4dc6c6490d75",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-23T21:20:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.155309+00:00"
-    },
-    {
-      "id": "42e30e3461a6",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/index/ifood",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:09.155146+00:00"
-    },
-    {
-      "id": "235a458842bc",
-      "title": "Put Gemini to work for you",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-17T17:00:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:08.442875+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "3cb7380077d7",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "scrapedAt": "2026-11-24T19:26:08.442470+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "6352fbce7f64",
-      "title": "The open-source movement wants Jensen Huang back",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . On Friday, a petition to reinstate Jensen Huang as CEO of Nvi",
-      "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-16T18:38:47+00:00",
-      "scrapedAt": "2026-11-24T19:26:08.228810+00:00"
-    },
-    {
-      "id": "a7033a8f14fc",
-      "title": "Research Reports",
-      "summary": "To access a report, click on the corresponding image below.",
-      "url": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-17T14:39:46+00:00",
-      "scrapedAt": "2026-11-24T19:26:08.227787+00:00"
-    },
-    {
-      "id": "ba625c17c59c",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is ad",
-      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T15:15:16+00:00",
-      "scrapedAt": "2026-11-24T19:26:08.222075+00:00"
     }
   ]
 }
