@@ -1,6 +1,207 @@
 {
-  "lastUpdated": "2026-12-02T05:36:04.126059+00:00",
+  "lastUpdated": "2026-12-03T10:02:19.613551+00:00",
   "articles": [
+    {
+      "id": "9b55fe55c4b8",
+      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 1",
+      "url": "https://arxiv.org/abs/2612.02471",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-03T00:00:00-05:00",
+      "scrapedAt": "2026-12-03T10:01:23.490380+00:00"
+    },
+    {
+      "id": "b382732c910e",
+      "title": "Motional goes driverless in Las Vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T13:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911928+00:00"
+    },
+    {
+      "id": "560b6ad52ba1",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T13:01:50+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911862+00:00"
+    },
+    {
+      "id": "a649d103012d",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T14:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911795+00:00"
+    },
+    {
+      "id": "935076eec52d",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T14:35:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911727+00:00"
+    },
+    {
+      "id": "1e9107a3d265",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911662+00:00"
+    },
+    {
+      "id": "95747d090bc6",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T16:55:23+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911597+00:00"
+    },
+    {
+      "id": "8feca21a5b51",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T17:02:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911528+00:00"
+    },
+    {
+      "id": "6f08fea0b832",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T19:29:16+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911458+00:00"
+    },
+    {
+      "id": "83f7513e7436",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T20:46:53+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911386+00:00"
+    },
+    {
+      "id": "7dabbf044855",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T02:10:36+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.911303+00:00"
+    },
+    {
+      "id": "a9ce47e4af7f",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.794279+00:00"
+    },
+    {
+      "id": "cda41b693589",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.794208+00:00"
+    },
+    {
+      "id": "681a0ed62878",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.794136+00:00"
+    },
+    {
+      "id": "02d82fd4f8c0",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.794064+00:00"
+    },
+    {
+      "id": "395ef68e91e7",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T01:05:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.793983+00:00"
+    },
+    {
+      "id": "6238cbd6407e",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.793878+00:00"
+    },
+    {
+      "id": "676fa2e45a4f",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.793783+00:00"
+    },
+    {
+      "id": "d44535ff5d6c",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-18T17:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:22.037577+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "20ed3c7d1f7f",
+      "title": "AI is straining America’s open records systems",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-11-25T10:00:00+00:00",
+      "scrapedAt": "2026-12-03T10:01:21.764921+00:00"
+    },
     {
       "id": "e571133124a7",
       "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
@@ -1110,207 +1311,6 @@
       "publishedAt": "2026-11-19T17:00:00+00:00",
       "scrapedAt": "2026-11-26T18:16:57.539179+00:00",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "dd7d55ac3bd7",
-      "title": "Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition",
-      "summary": "arXiv:2611.31284v1 Announce Type: new Abstract: Autonomous agent governance is commonly framed as a problem of enforcing correct execution. However, in multi-agent systems, an equally fundamental ques",
-      "url": "https://arxiv.org/abs/2611.31284",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-11-25T00:00:00-05:00",
-      "scrapedAt": "2026-11-25T18:32:59.562093+00:00"
-    },
-    {
-      "id": "bc914d95aadb",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T21:32:38+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178383+00:00"
-    },
-    {
-      "id": "84cfd1b9e3c3",
-      "title": "Even the best AI agents struggle with everyday life",
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T21:33:29+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178314+00:00"
-    },
-    {
-      "id": "dcfea5a712b9",
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T21:48:27+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178242+00:00"
-    },
-    {
-      "id": "493e269f01dc",
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T22:27:52+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178174+00:00"
-    },
-    {
-      "id": "d7c3fae085f1",
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T00:12:02+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178105+00:00"
-    },
-    {
-      "id": "4621f767e4cf",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T13:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.178023+00:00"
-    },
-    {
-      "id": "0cb60670470d",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T14:10:18+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.177930+00:00"
-    },
-    {
-      "id": "45abf29e2969",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to deve",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T15:41:43+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.177858+00:00"
-    },
-    {
-      "id": "a07adeabc9e7",
-      "title": "State AGs fight Character AI’s plan to auction off users’ private chats",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T17:35:58+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.177754+00:00"
-    },
-    {
-      "id": "fd530c75c77a",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T18:11:46+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.177670+00:00"
-    },
-    {
-      "id": "57c260d39b61",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.087156+00:00"
-    },
-    {
-      "id": "b13885c65c3d",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.087079+00:00"
-    },
-    {
-      "id": "6e7f073ccc2e",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.087051+00:00"
-    },
-    {
-      "id": "5b23d2436c25",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T11:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.086963+00:00"
-    },
-    {
-      "id": "2fb78c77ddc3",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-24T13:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:59.086852+00:00"
-    },
-    {
-      "id": "d44535ff5d6c",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-18T17:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:58.383806+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "cea875c8cb7c",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are",
-      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-18T10:20:30+00:00",
-      "scrapedAt": "2026-11-25T18:32:57.947775+00:00"
-    },
-    {
-      "id": "1294e01be55f",
-      "title": "The AI Hype Index: AI is everywhere",
-      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you migh",
-      "url": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-18T14:42:44+00:00",
-      "scrapedAt": "2026-11-25T18:32:57.946343+00:00"
-    },
-    {
-      "id": "20ed3c7d1f7f",
-      "title": "AI is straining America’s open records systems",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T10:00:00+00:00",
-      "scrapedAt": "2026-11-25T18:32:57.943123+00:00"
     }
   ]
 }
