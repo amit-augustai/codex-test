@@ -1,6 +1,207 @@
 {
-  "lastUpdated": "2026-12-04T16:47:00.806096+00:00",
+  "lastUpdated": "2026-12-05T16:57:19.307077+00:00",
   "articles": [
+    {
+      "id": "519c5546338d",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T11:00:00+00:00",
+      "scrapedAt": "2026-12-05T16:56:23.070150+00:00"
+    },
+    {
+      "id": "3b1a8e56082c",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T13:00:00+00:00",
+      "scrapedAt": "2026-12-05T16:56:23.070091+00:00"
+    },
+    {
+      "id": "98c7ec0e3ca2",
+      "title": "LinkedIn still has a ton of AI posts",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T12:30:05-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.908659+00:00"
+    },
+    {
+      "id": "7d07e979ee17",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T12:42:52-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.908361+00:00"
+    },
+    {
+      "id": "3a46a259bedc",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post . Pillowfort powered by the Gemini 4 model family, and",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T13:00:00-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.908051+00:00"
+    },
+    {
+      "id": "3e3b545a4ab6",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T15:22:46-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.907743+00:00"
+    },
+    {
+      "id": "93f9531a4221",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X . \"hearing … it's probably over for [Bitcoin],\" read a popular X post . More adva",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T17:59:14-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.907495+00:00"
+    },
+    {
+      "id": "2bbc3ec16c8a",
+      "title": "Silicon Valley, is this your king?",
+      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T18:15:00-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.907241+00:00"
+    },
+    {
+      "id": "4015bd1db3bf",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how wou",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T07:00:00-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.907041+00:00"
+    },
+    {
+      "id": "277f68ff6d6f",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers a",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T08:57:34-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.906804+00:00"
+    },
+    {
+      "id": "1f2266d645ac",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jense",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T13:45:03-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.906526+00:00"
+    },
+    {
+      "id": "344eb401412d",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T10:00:00-05:00",
+      "scrapedAt": "2026-12-05T16:56:22.906145+00:00"
+    },
+    {
+      "id": "1ba4725931ac",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T18:52:15+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560617+00:00"
+    },
+    {
+      "id": "f46bdc2e5157",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560572+00:00"
+    },
+    {
+      "id": "dd2258af7ac2",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T22:07:35+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560514+00:00"
+    },
+    {
+      "id": "17f3daa48d3c",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560471+00:00"
+    },
+    {
+      "id": "6fe36d491058",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T01:29:08+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560425+00:00"
+    },
+    {
+      "id": "435db3f7d382",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T16:45:11+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.560368+00:00"
+    },
+    {
+      "id": "cb0c8bb2fd22",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "scrapedAt": "2026-12-05T16:56:22.451792+00:00"
+    },
+    {
+      "id": "4c3ac0becb9b",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-11-19T18:00:00+00:00",
+      "scrapedAt": "2026-12-05T16:56:21.947439+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
+    },
     {
       "id": "01e51e2d67f9",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -941,378 +1142,6 @@
       "category": "product",
       "publishedAt": "2026-11-29T15:36:00+00:00",
       "scrapedAt": "2026-11-29T16:50:50.801707+00:00"
-    },
-    {
-      "id": "0b3b0c708b36",
-      "title": "Claude sabotaging ML research tasks?",
-      "summary": "Score: 753 points",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-27T08:28:08+00:00",
-      "scrapedAt": "2026-11-28T16:44:32.784998+00:00"
-    },
-    {
-      "id": "5eac830087b3",
-      "title": "Started writing book on how ai changes development.formals, docs, tests",
-      "summary": "Score: 4 points",
-      "url": "https://github.com/posix4e/growing-verified-systems",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T15:48:05+00:00",
-      "scrapedAt": "2026-11-28T16:44:32.639184+00:00"
-    },
-    {
-      "id": "fb4a3e615b0c",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "summary": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)<p>Runnin",
-      "url": "https://fleetlayer.ai/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T08:37:09+00:00",
-      "scrapedAt": "2026-11-28T16:44:32.450872+00:00"
-    },
-    {
-      "id": "8f606a0a5199",
-      "title": "If AI takes every job who will buy things?",
-      "summary": "Score: 29 points",
-      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T16:09:11+00:00",
-      "scrapedAt": "2026-11-28T16:44:32.234658+00:00"
-    },
-    {
-      "id": "9de8784bc541",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "summary": "Score: 622 points",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-27T19:31:01+00:00",
-      "scrapedAt": "2026-11-28T16:44:32.094446+00:00"
-    },
-    {
-      "id": "ad63488950df",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "Score: 494 points",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-25T15:16:53+00:00",
-      "scrapedAt": "2026-11-28T16:44:31.426956+00:00"
-    },
-    {
-      "id": "5f5cc23b7cd1",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "summary": "Score: 232 points",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-24T18:10:45+00:00",
-      "scrapedAt": "2026-11-28T16:44:31.178852+00:00"
-    },
-    {
-      "id": "f31ef9b43ca8",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "summary": "Score: 35 points",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T14:09:39+00:00",
-      "scrapedAt": "2026-11-28T16:44:31.074107+00:00"
-    },
-    {
-      "id": "2db2dbaeed8c",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "Score: 121 points",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T11:57:04+00:00",
-      "scrapedAt": "2026-11-28T16:44:31.001161+00:00"
-    },
-    {
-      "id": "d09e8118739d",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "summary": "Score: 420 points",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T10:37:40+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.931052+00:00"
-    },
-    {
-      "id": "87d5fd7edaca",
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-      "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T14:27:35+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.689668+00:00"
-    },
-    {
-      "id": "04558401faec",
-      "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-      "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-      "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-23T17:52:56+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.689631+00:00"
-    },
-    {
-      "id": "8d2fedfb5ff5",
-      "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-      "summary": "It will take mathematicians months to understand the “alien” 17-million-line solution an Anthropic researcher produced for the Riemann hypothesis.",
-      "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T10:15:00+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.689597+00:00"
-    },
-    {
-      "id": "9df047b191f8",
-      "title": "Don’t Bring Up AI if You Want to Enjoy Your Thanksgiving",
-      "summary": "Young people anxious about their futures say they’re increasingly frustrated with their pro-AI parents. They’re worried it’s going to make holiday gatherings very tense.",
-      "url": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T10:45:00+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.689560+00:00"
-    },
-    {
-      "id": "d3778604bcc7",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-28T14:00:00+00:00",
-      "scrapedAt": "2026-11-28T16:44:30.092191+00:00"
-    },
-    {
-      "id": "7121ba7c9173",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-20T10:00:00+00:00",
-      "scrapedAt": "2026-11-28T16:44:29.991478+00:00"
-    },
-    {
-      "id": "b86580389642",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at t",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-20T18:15:15+00:00",
-      "scrapedAt": "2026-11-28T16:44:29.176767+00:00"
-    },
-    {
-      "id": "8b362bcfc1a0",
-      "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T16:00:00+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.189213+00:00"
-    },
-    {
-      "id": "a2a320b8b180",
-      "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-      "summary": "The Nvidia CEO opened up about his personal life, defended his reinstatement, and acknowledged that his intense management style had hurt his staff.",
-      "url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T17:44:53+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.189160+00:00"
-    },
-    {
-      "id": "c5c5c84e1b37",
-      "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-      "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
-      "url": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T23:39:04+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.189104+00:00"
-    },
-    {
-      "id": "c5eb6e0ca7f1",
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
-      "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T11:30:00+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.189046+00:00"
-    },
-    {
-      "id": "09a434e9c033",
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-26T10:51:27+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.188989+00:00"
-    },
-    {
-      "id": "2eb2d56553b5",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-11-27T07:00:00+00:00",
-      "scrapedAt": "2026-11-27T17:59:16.188912+00:00"
-    },
-    {
-      "id": "31bde7b6ca68",
-      "title": "Tidal will start banning AI-generated music next month",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per d",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T12:17:09-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.107512+00:00"
-    },
-    {
-      "id": "8c13239162a0",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "summary": "Though David Fincher 's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth , early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised quest",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T13:15:00-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.107194+00:00"
-    },
-    {
-      "id": "a6b90ed42e09",
-      "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders hel",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-24T15:02:03-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.106618+00:00"
-    },
-    {
-      "id": "62d538fd4665",
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world , leaving companies scrambling to figure out how to respond. While some, ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T08:00:00-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.106162+00:00"
-    },
-    {
-      "id": "f73e5ac199d7",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune . The discussions, which could end Amazon's block on Muse , reportedly cente",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T09:12:33-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.105833+00:00"
-    },
-    {
-      "id": "0cb6d0baeb49",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcri",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T11:00:59-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.105460+00:00"
-    },
-    {
-      "id": "4d16d40e18b4",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "summary": "In an announcement on Wednesday , the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative . With several ",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T12:44:51-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.105073+00:00"
-    },
-    {
-      "id": "6d162717023f",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows ",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T16:51:26-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.104635+00:00"
-    },
-    {
-      "id": "2b77243de9e1",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-26T04:54:40-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.104250+00:00"
-    },
-    {
-      "id": "87888e326313",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-27T09:00:00-05:00",
-      "scrapedAt": "2026-11-27T17:59:16.103548+00:00"
-    },
-    {
-      "id": "4c9ff179b519",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-26T20:03:54+00:00",
-      "scrapedAt": "2026-11-27T17:59:15.602487+00:00"
-    },
-    {
-      "id": "3987a8727774",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-12T18:00:00+00:00",
-      "scrapedAt": "2026-11-27T17:59:14.934329+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "4c3ac0becb9b",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-19T18:00:00+00:00",
-      "scrapedAt": "2026-11-27T17:59:14.934068+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "00fbeb28d23d",
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT",
-      "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-12T20:16:24+00:00",
-      "scrapedAt": "2026-11-27T17:59:14.696048+00:00"
     }
   ]
 }
