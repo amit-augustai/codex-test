@@ -1,6 +1,206 @@
 {
-  "lastUpdated": "2026-12-05T16:57:19.307077+00:00",
+  "lastUpdated": "2026-12-06T16:56:11.894844+00:00",
   "articles": [
+    {
+      "id": "7d73445063ce",
+      "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+      "summary": "Score: 12 points",
+      "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-05T21:46:45+00:00",
+      "scrapedAt": "2026-12-06T16:55:17.387827+00:00"
+    },
+    {
+      "id": "70b5eceb070f",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary": "Score: 344 points",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-06T04:03:56+00:00",
+      "scrapedAt": "2026-12-06T16:55:17.124675+00:00"
+    },
+    {
+      "id": "fe38d1140b71",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "summary": "Score: 112 points",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-06T14:46:23+00:00",
+      "scrapedAt": "2026-12-06T16:55:17.072763+00:00"
+    },
+    {
+      "id": "815858912d8e",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "Score: 239 points",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-06T13:36:11+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.965845+00:00"
+    },
+    {
+      "id": "4fdd9096efda",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "summary": "Score: 332 points",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-06T05:37:18+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.896383+00:00"
+    },
+    {
+      "id": "9f8f80e4bfea",
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T16:53:30+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215229+00:00"
+    },
+    {
+      "id": "0261e4a156ab",
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-02T19:38:13+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215191+00:00"
+    },
+    {
+      "id": "f9c16bf31afa",
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215150+00:00"
+    },
+    {
+      "id": "9c38e38754c6",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T10:00:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215095+00:00"
+    },
+    {
+      "id": "2722e9d56199",
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215057+00:00"
+    },
+    {
+      "id": "3147e17d5a6c",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-03T22:13:08+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.215016+00:00"
+    },
+    {
+      "id": "5b75a3d4f930",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-04T10:30:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.214975+00:00"
+    },
+    {
+      "id": "943fa67d0e44",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-06T12:00:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:16.214827+00:00"
+    },
+    {
+      "id": "e4bb45878045",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T14:49:32-05:00",
+      "scrapedAt": "2026-12-06T16:55:16.143244+00:00"
+    },
+    {
+      "id": "bb6b2ee2f412",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T17:46:47-05:00",
+      "scrapedAt": "2026-12-06T16:55:16.142945+00:00"
+    },
+    {
+      "id": "7d474ec9f74d",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-06T11:21:15-05:00",
+      "scrapedAt": "2026-12-06T16:55:16.142490+00:00"
+    },
+    {
+      "id": "3a1adfac57c7",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T18:51:03+00:00",
+      "scrapedAt": "2026-12-06T16:55:15.810398+00:00"
+    },
+    {
+      "id": "00333832e983",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "scrapedAt": "2026-12-06T16:55:15.810356+00:00"
+    },
+    {
+      "id": "6fdaff1353d8",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-06T16:32:36+00:00",
+      "scrapedAt": "2026-12-06T16:55:15.810302+00:00"
+    },
+    {
+      "id": "870ba9272c2f",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "scrapedAt": "2026-12-06T16:55:15.754761+00:00"
+    },
     {
       "id": "519c5546338d",
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
@@ -1012,136 +1212,6 @@
       "category": "product",
       "publishedAt": "2026-11-30T18:19:07+00:00",
       "scrapedAt": "2026-11-30T21:02:33.680452+00:00"
-    },
-    {
-      "id": "d21818c819d3",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "summary": "Score: 69 points",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-26T21:08:12+00:00",
-      "scrapedAt": "2026-11-29T16:50:53.607074+00:00"
-    },
-    {
-      "id": "61f21c09a805",
-      "title": "AI wiki clones are hurting your favourite wiki",
-      "summary": "Score: 13 points",
-      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-29T08:25:26+00:00",
-      "scrapedAt": "2026-11-29T16:50:53.258769+00:00"
-    },
-    {
-      "id": "a0b316801db5",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "summary": "Score: 388 points",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-29T08:41:43+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.714203+00:00"
-    },
-    {
-      "id": "8148c3dcc18f",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "summary": "Score: 79 points",
-      "url": "https://pequalnp.com/pnp",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-29T13:43:04+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.545737+00:00"
-    },
-    {
-      "id": "6cd974416386",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "summary": "Score: 529 points",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-28T20:07:37+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.425565+00:00"
-    },
-    {
-      "id": "fe8efe20376f",
-      "title": "Optimizing Rustc's next trait solver",
-      "summary": "Score: 191 points",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-25T13:23:58+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.348903+00:00"
-    },
-    {
-      "id": "5e015a2248d3",
-      "title": "Study explains why radiation-triggered failures occur in electronics",
-      "summary": "Score: 6 points",
-      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-26T05:14:09+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.233929+00:00"
-    },
-    {
-      "id": "79daecd850da",
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "summary": "Score: 46 points",
-      "url": "https://danilafe.com/blog/verifiable_language/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-29T11:37:24+00:00",
-      "scrapedAt": "2026-11-29T16:50:52.120259+00:00"
-    },
-    {
-      "id": "20fe8b50cff1",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "summary": "Score: 131 points",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-11-29T08:37:49+00:00",
-      "scrapedAt": "2026-11-29T16:50:51.973250+00:00"
-    },
-    {
-      "id": "fe0929ed6a70",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-11-28T13:54:58-05:00",
-      "scrapedAt": "2026-11-29T16:50:51.282727+00:00"
-    },
-    {
-      "id": "e4d613bdad90",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-28T17:46:47+00:00",
-      "scrapedAt": "2026-11-29T16:50:50.801815+00:00"
-    },
-    {
-      "id": "68423e5cf564",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-28T20:45:00+00:00",
-      "scrapedAt": "2026-11-29T16:50:50.801768+00:00"
-    },
-    {
-      "id": "fbd59acf27cc",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-11-29T15:36:00+00:00",
-      "scrapedAt": "2026-11-29T16:50:50.801707+00:00"
     }
   ]
 }
