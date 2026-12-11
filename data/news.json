@@ -1,6 +1,210 @@
 {
-  "lastUpdated": "2026-12-09T23:16:33.076403+00:00",
+  "lastUpdated": "2026-12-11T01:20:53.705244+00:00",
   "articles": [
+    {
+      "id": "858e113d811c",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We a",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-10T00:00:00-05:00",
+      "scrapedAt": "2026-12-11T01:19:56.535996+00:00"
+    },
+    {
+      "id": "11611dff74a3",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their perfo",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-10T00:00:00-05:00",
+      "scrapedAt": "2026-12-11T01:19:56.535840+00:00"
+    },
+    {
+      "id": "7c2b46d40cd5",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T02:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127481+00:00"
+    },
+    {
+      "id": "ad2b6a1baae9",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T13:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127413+00:00"
+    },
+    {
+      "id": "52ae5c8c9134",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T14:58:02+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127347+00:00"
+    },
+    {
+      "id": "5a3d13f5cc53",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T15:20:13+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127280+00:00"
+    },
+    {
+      "id": "59ca0fa6d251",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127213+00:00"
+    },
+    {
+      "id": "186609de096c",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T16:39:55+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127124+00:00"
+    },
+    {
+      "id": "46ba075175e6",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T18:49:39+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.127056+00:00"
+    },
+    {
+      "id": "45455fdaf1b0",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T21:14:59+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.126986+00:00"
+    },
+    {
+      "id": "136128ebb1ee",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-10T21:20:03+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.126913+00:00"
+    },
+    {
+      "id": "4d2695f2692d",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-11T00:55:42+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.126833+00:00"
+    },
+    {
+      "id": "35b2e1ca87c3",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.031977+00:00"
+    },
+    {
+      "id": "ba319ed3d5e3",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T12:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.031906+00:00"
+    },
+    {
+      "id": "849ecc633230",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.031827+00:00"
+    },
+    {
+      "id": "eb02142806d9",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T15:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:56.031740+00:00"
+    },
+    {
+      "id": "f6f91cbdda41",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:55.327401+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "991929d0e4da",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:55.327252+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "ad78fe325c5d",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:55.327229+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "7597da810292",
+      "title": "New updates to SynthID Detector",
+      "summary": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "scrapedAt": "2026-12-11T01:19:55.327200+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
+    },
     {
       "id": "a9db8aea93b7",
       "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
@@ -1213,207 +1417,6 @@
       "category": "product",
       "publishedAt": "2026-12-03T14:00:00+00:00",
       "scrapedAt": "2026-12-04T16:46:02.410178+00:00"
-    },
-    {
-      "id": "9b55fe55c4b8",
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 1",
-      "url": "https://arxiv.org/abs/2612.02471",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-03T00:00:00-05:00",
-      "scrapedAt": "2026-12-03T10:01:23.490380+00:00"
-    },
-    {
-      "id": "b382732c910e",
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T13:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911928+00:00"
-    },
-    {
-      "id": "560b6ad52ba1",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T13:01:50+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911862+00:00"
-    },
-    {
-      "id": "a649d103012d",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T14:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911795+00:00"
-    },
-    {
-      "id": "935076eec52d",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T14:35:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911727+00:00"
-    },
-    {
-      "id": "1e9107a3d265",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T16:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911662+00:00"
-    },
-    {
-      "id": "95747d090bc6",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T16:55:23+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911597+00:00"
-    },
-    {
-      "id": "8feca21a5b51",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T17:02:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911528+00:00"
-    },
-    {
-      "id": "6f08fea0b832",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T19:29:16+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911458+00:00"
-    },
-    {
-      "id": "83f7513e7436",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-02T20:46:53+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911386+00:00"
-    },
-    {
-      "id": "7dabbf044855",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-03T02:10:36+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.911303+00:00"
-    },
-    {
-      "id": "a9ce47e4af7f",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.794279+00:00"
-    },
-    {
-      "id": "cda41b693589",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.794208+00:00"
-    },
-    {
-      "id": "681a0ed62878",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.794136+00:00"
-    },
-    {
-      "id": "02d82fd4f8c0",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.794064+00:00"
-    },
-    {
-      "id": "395ef68e91e7",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T01:05:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.793983+00:00"
-    },
-    {
-      "id": "6238cbd6407e",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.793878+00:00"
-    },
-    {
-      "id": "676fa2e45a4f",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-02T20:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.793783+00:00"
-    },
-    {
-      "id": "d44535ff5d6c",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-11-18T17:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:22.037577+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "20ed3c7d1f7f",
-      "title": "AI is straining America’s open records systems",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-11-25T10:00:00+00:00",
-      "scrapedAt": "2026-12-03T10:01:21.764921+00:00"
     }
   ]
 }
