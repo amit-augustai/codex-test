@@ -1,6 +1,210 @@
 {
-  "lastUpdated": "2026-12-17T14:58:55.988921+00:00",
+  "lastUpdated": "2026-12-18T14:50:30.634360+00:00",
   "articles": [
+    {
+      "id": "c3e2da44049c",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00-05:00",
+      "scrapedAt": "2026-12-18T14:49:33.377564+00:00"
+    },
+    {
+      "id": "e3ea23577fc7",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengin",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00-05:00",
+      "scrapedAt": "2026-12-18T14:49:33.377506+00:00"
+    },
+    {
+      "id": "a22fbbb6614f",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not a",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00-05:00",
+      "scrapedAt": "2026-12-18T14:49:33.377446+00:00"
+    },
+    {
+      "id": "d4897b28179a",
+      "title": "Reliable Activation Steering under Sampling",
+      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00-05:00",
+      "scrapedAt": "2026-12-18T14:49:33.377376+00:00"
+    },
+    {
+      "id": "553c04b3464f",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00-05:00",
+      "scrapedAt": "2026-12-18T14:49:33.377307+00:00"
+    },
+    {
+      "id": "af6887151699",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T18:00:31+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983805+00:00"
+    },
+    {
+      "id": "d20e4172c58e",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T18:09:35+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983775+00:00"
+    },
+    {
+      "id": "bf4e9cd2fa84",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983742+00:00"
+    },
+    {
+      "id": "292e3077781c",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig int",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T19:30:32+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983709+00:00"
+    },
+    {
+      "id": "18966823ae06",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T19:55:41+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983658+00:00"
+    },
+    {
+      "id": "f06ee808a040",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T20:52:29+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983627+00:00"
+    },
+    {
+      "id": "ea513bf8890b",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T20:58:38+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983594+00:00"
+    },
+    {
+      "id": "0ce5ba104633",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T22:16:36+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983560+00:00"
+    },
+    {
+      "id": "e4e38903430f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T01:02:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983522+00:00"
+    },
+    {
+      "id": "aa114080021a",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.983476+00:00"
+    },
+    {
+      "id": "74d9d3042ad3",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.916490+00:00"
+    },
+    {
+      "id": "ad78fe325c5d",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.425648+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "7597da810292",
+      "title": "New updates to SynthID Detector",
+      "summary": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.425637+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "68f78e444117",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.425310+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
+    },
+    {
+      "id": "659b5fc02768",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "scrapedAt": "2026-12-18T14:49:32.425291+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+    },
     {
       "id": "0ad64e6a36f7",
       "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
@@ -1398,210 +1602,6 @@
       "category": "product",
       "publishedAt": "2026-12-11T18:23:07+00:00",
       "scrapedAt": "2026-12-12T01:19:11.065811+00:00"
-    },
-    {
-      "id": "858e113d811c",
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We a",
-      "url": "https://arxiv.org/abs/2612.13798",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-10T00:00:00-05:00",
-      "scrapedAt": "2026-12-11T01:19:56.535996+00:00"
-    },
-    {
-      "id": "11611dff74a3",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their perfo",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-10T00:00:00-05:00",
-      "scrapedAt": "2026-12-11T01:19:56.535840+00:00"
-    },
-    {
-      "id": "7c2b46d40cd5",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T02:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127481+00:00"
-    },
-    {
-      "id": "ad2b6a1baae9",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T13:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127413+00:00"
-    },
-    {
-      "id": "52ae5c8c9134",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T14:58:02+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127347+00:00"
-    },
-    {
-      "id": "5a3d13f5cc53",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T15:20:13+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127280+00:00"
-    },
-    {
-      "id": "59ca0fa6d251",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T16:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127213+00:00"
-    },
-    {
-      "id": "186609de096c",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T16:39:55+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127124+00:00"
-    },
-    {
-      "id": "46ba075175e6",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T18:49:39+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.127056+00:00"
-    },
-    {
-      "id": "45455fdaf1b0",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T21:14:59+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.126986+00:00"
-    },
-    {
-      "id": "136128ebb1ee",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T21:20:03+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.126913+00:00"
-    },
-    {
-      "id": "4d2695f2692d",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T00:55:42+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.126833+00:00"
-    },
-    {
-      "id": "35b2e1ca87c3",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.031977+00:00"
-    },
-    {
-      "id": "ba319ed3d5e3",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T12:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.031906+00:00"
-    },
-    {
-      "id": "849ecc633230",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T14:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.031827+00:00"
-    },
-    {
-      "id": "eb02142806d9",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T15:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:56.031740+00:00"
-    },
-    {
-      "id": "f6f91cbdda41",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T16:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:55.327401+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "991929d0e4da",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T17:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:55.327252+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "ad78fe325c5d",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T17:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:55.327229+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "7597da810292",
-      "title": "New updates to SynthID Detector",
-      "summary": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-10T17:00:00+00:00",
-      "scrapedAt": "2026-12-11T01:19:55.327200+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
     }
   ]
 }
