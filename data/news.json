@@ -1,6 +1,206 @@
 {
-  "lastUpdated": "2026-12-19T13:58:37.473308+00:00",
+  "lastUpdated": "2026-12-20T14:13:29.276890+00:00",
   "articles": [
+    {
+      "id": "6a9c51e6a052",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "summary": "Score: 26 points",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-20T07:51:46+00:00",
+      "scrapedAt": "2026-12-20T14:12:32.911341+00:00"
+    },
+    {
+      "id": "0d8fc070db2e",
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "Score: 317 points",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-18T18:47:10+00:00",
+      "scrapedAt": "2026-12-20T14:12:32.862397+00:00"
+    },
+    {
+      "id": "5561e2b5ffae",
+      "title": "Don't pay Claude API rates",
+      "summary": "Score: 850 points",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-19T22:47:07+00:00",
+      "scrapedAt": "2026-12-20T14:12:32.818702+00:00"
+    },
+    {
+      "id": "0e490c467cfd",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "summary": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.<p>As a side effect and to my surprise, the document assumed to be the 1",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-17T02:15:52+00:00",
+      "scrapedAt": "2026-12-20T14:12:32.193106+00:00"
+    },
+    {
+      "id": "e639f4ce2008",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "Score: 324 points",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-20T12:37:23+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.819383+00:00"
+    },
+    {
+      "id": "943315100937",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T18:16:09+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615867+00:00"
+    },
+    {
+      "id": "1986583a9a7d",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T18:42:51+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615829+00:00"
+    },
+    {
+      "id": "d88ed2dde01c",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T21:19:42+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615791+00:00"
+    },
+    {
+      "id": "a605e6a4c660",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T10:30:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615748+00:00"
+    },
+    {
+      "id": "bfc8e119ada5",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T11:00:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615707+00:00"
+    },
+    {
+      "id": "86eee2303e84",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T12:00:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615660+00:00"
+    },
+    {
+      "id": "433dc736f7fe",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615617+00:00"
+    },
+    {
+      "id": "8c7c3223df6a",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T11:00:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615572+00:00"
+    },
+    {
+      "id": "bb4ffe9c3d4b",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T13:00:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615523+00:00"
+    },
+    {
+      "id": "0b30e2651afa",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-20T10:30:00+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.615461+00:00"
+    },
+    {
+      "id": "d66321bf5f66",
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in th",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T09:00:00-05:00",
+      "scrapedAt": "2026-12-20T14:12:31.562120+00:00"
+    },
+    {
+      "id": "7266f9ca1ce3",
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T10:00:00-05:00",
+      "scrapedAt": "2026-12-20T14:12:31.561820+00:00"
+    },
+    {
+      "id": "e3c49bf4f529",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge - AI",
+      "category": "product",
+      "publishedAt": "2026-12-20T06:59:15-05:00",
+      "scrapedAt": "2026-12-20T14:12:31.554249+00:00"
+    },
+    {
+      "id": "80b55bc7f09f",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T20:05:57+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.190470+00:00"
+    },
+    {
+      "id": "d833a9899808",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-19T20:43:28+00:00",
+      "scrapedAt": "2026-12-20T14:12:31.190414+00:00"
+    },
     {
       "id": "8876cc607310",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -1402,206 +1602,6 @@
       "category": "product",
       "publishedAt": "2026-12-13T21:51:05+00:00",
       "scrapedAt": "2026-12-13T23:37:28.911671+00:00"
-    },
-    {
-      "id": "7c37aa57dfa8",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T20:31:32+00:00",
-      "scrapedAt": "2026-12-12T23:53:49.321106+00:00"
-    },
-    {
-      "id": "8590bdf84946",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T23:21:20+00:00",
-      "scrapedAt": "2026-12-12T23:53:49.321071+00:00"
-    },
-    {
-      "id": "8ac69085b7a7",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T00:00:13+00:00",
-      "scrapedAt": "2026-12-12T23:53:49.321035+00:00"
-    },
-    {
-      "id": "0ed9b2282578",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T10:30:00+00:00",
-      "scrapedAt": "2026-12-12T23:53:49.320993+00:00"
-    },
-    {
-      "id": "04b63b366b9b",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T13:00:00+00:00",
-      "scrapedAt": "2026-12-12T23:53:49.320922+00:00"
-    },
-    {
-      "id": "15acf790334b",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3 , which launched today as the first major software update for ",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-10T16:59:56-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.199661+00:00"
-    },
-    {
-      "id": "62af4a72186f",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data , including training AI, in new MyQ Terms of Service",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T04:07:13-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.199355+00:00"
-    },
-    {
-      "id": "cfc3a6296d87",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives ",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T08:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.199125+00:00"
-    },
-    {
-      "id": "ae04f9e46c6c",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's fo",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T08:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.198907+00:00"
-    },
-    {
-      "id": "71126cebbb05",
-      "title": "The minimalist phones are starting to figure it out",
-      "summary": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light P",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T10:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.198713+00:00"
-    },
-    {
-      "id": "cb6f5cba8658",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke m",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T14:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.198456+00:00"
-    },
-    {
-      "id": "b95cf340273c",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-11T18:13:05-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.198259+00:00"
-    },
-    {
-      "id": "4630dcd461ce",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T07:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.198019+00:00"
-    },
-    {
-      "id": "12e1c9afd6cf",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T12:24:57-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.197756+00:00"
-    },
-    {
-      "id": "0d5232781e70",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T14:13:02-05:00",
-      "scrapedAt": "2026-12-12T23:53:49.197312+00:00"
-    },
-    {
-      "id": "76d1ea132f81",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular w",
-      "url": "https://arxiv.org/abs/2612.15898",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-12T00:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:48.929743+00:00"
-    },
-    {
-      "id": "c576d4e02dff",
-      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods",
-      "url": "https://arxiv.org/abs/2612.15896",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-12T00:00:00-05:00",
-      "scrapedAt": "2026-12-12T23:53:48.929678+00:00"
-    },
-    {
-      "id": "2b52324bc70f",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T17:27:55+00:00",
-      "scrapedAt": "2026-12-12T23:53:48.453649+00:00"
-    },
-    {
-      "id": "63ba25e1d0dd",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T18:00:00+00:00",
-      "scrapedAt": "2026-12-12T23:53:48.453615+00:00"
-    },
-    {
-      "id": "a0075ef57477",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-12T20:50:56+00:00",
-      "scrapedAt": "2026-12-12T23:53:48.453561+00:00"
     }
   ]
 }
