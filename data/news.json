@@ -1,6 +1,208 @@
 {
-  "lastUpdated": "2026-12-23T15:39:33.286074+00:00",
+  "lastUpdated": "2026-12-24T15:34:45.924889+00:00",
   "articles": [
+    {
+      "id": "608f50a80dde",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters g",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-24T00:00:00-05:00",
+      "scrapedAt": "2026-12-24T15:33:50.440984+00:00"
+    },
+    {
+      "id": "e0ddecdb325b",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such clai",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-24T00:00:00-05:00",
+      "scrapedAt": "2026-12-24T15:33:50.440870+00:00"
+    },
+    {
+      "id": "34d92599d2a2",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen en",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-24T00:00:00-05:00",
+      "scrapedAt": "2026-12-24T15:33:50.440744+00:00"
+    },
+    {
+      "id": "23c1d76079ec",
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishon",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-24T00:00:00-05:00",
+      "scrapedAt": "2026-12-24T15:33:50.440590+00:00"
+    },
+    {
+      "id": "e3406e4f99da",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.067183+00:00"
+    },
+    {
+      "id": "800bb5dd8a5e",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T18:12:10+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.067111+00:00"
+    },
+    {
+      "id": "e50e1488e889",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T18:51:10+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.067034+00:00"
+    },
+    {
+      "id": "624ad9a827db",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T22:19:38+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.066947+00:00"
+    },
+    {
+      "id": "92a407871bad",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.066863+00:00"
+    },
+    {
+      "id": "77d701e99377",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.019384+00:00"
+    },
+    {
+      "id": "b8db9f7af6da",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:50.019274+00:00"
+    },
+    {
+      "id": "cc6d3e1dfc0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-16T16:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:49.253200+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "f5b26058b040",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T14:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:49.253114+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "331df55f125f",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:49.000977+00:00"
+    },
+    {
+      "id": "2d1e65c598c2",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-16T13:30:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.998171+00:00"
+    },
+    {
+      "id": "3987f4a3c60d",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the lat",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.997267+00:00"
+    },
+    {
+      "id": "f72073fbb012",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same ti",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-17T09:40:09+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.996065+00:00"
+    },
+    {
+      "id": "1a35c6209639",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez kne",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.976181+00:00"
+    },
+    {
+      "id": "76c7210eec43",
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Revie",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.969868+00:00"
+    },
+    {
+      "id": "c8385a7f4cc1",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "scrapedAt": "2026-12-24T15:33:48.968672+00:00"
+    },
     {
       "id": "2f40986968f0",
       "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
@@ -1210,408 +1412,6 @@
       "publishedAt": "2026-12-17T17:00:00+00:00",
       "scrapedAt": "2026-12-18T14:49:32.425291+00:00",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "0ad64e6a36f7",
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requireme",
-      "url": "https://arxiv.org/abs/2612.25247",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.739509+00:00"
-    },
-    {
-      "id": "3820339bc358",
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and ",
-      "url": "https://arxiv.org/abs/2612.25217",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.739384+00:00"
-    },
-    {
-      "id": "189928473d39",
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBenc",
-      "url": "https://arxiv.org/abs/2612.25198",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.739274+00:00"
-    },
-    {
-      "id": "7f62633eed75",
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational ",
-      "url": "https://arxiv.org/abs/2612.25177",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.739156+00:00"
-    },
-    {
-      "id": "ca9b93191c45",
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily exami",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.739052+00:00"
-    },
-    {
-      "id": "6bfdcc794356",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particular",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00-05:00",
-      "scrapedAt": "2026-12-17T14:58:00.738913+00:00"
-    },
-    {
-      "id": "e864e91271be",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T19:13:34+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125918+00:00"
-    },
-    {
-      "id": "f0c8861f0b63",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T20:38:07+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125850+00:00"
-    },
-    {
-      "id": "2f8a35045f86",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T20:40:00+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125779+00:00"
-    },
-    {
-      "id": "8af16e2ba82b",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T20:48:54+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125707+00:00"
-    },
-    {
-      "id": "a607d9f6450b",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T22:01:11+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125634+00:00"
-    },
-    {
-      "id": "ced3bc7080bf",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T00:21:58+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125559+00:00"
-    },
-    {
-      "id": "bb86d3d2955f",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T01:09:22+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125457+00:00"
-    },
-    {
-      "id": "6548855c1680",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T04:53:24+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125380+00:00"
-    },
-    {
-      "id": "3882458ea776",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging ",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T14:30:22+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.125288+00:00"
-    },
-    {
-      "id": "2e94190f1c15",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "scrapedAt": "2026-12-17T14:58:00.014892+00:00"
-    },
-    {
-      "id": "f5b26058b040",
-      "title": "What artists taught us about creative tools in 2026",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-17T14:00:00+00:00",
-      "scrapedAt": "2026-12-17T14:57:59.235020+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "0d1f4d294aa3",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was strug",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-09T14:22:13+00:00",
-      "scrapedAt": "2026-12-17T14:57:59.061955+00:00"
-    },
-    {
-      "id": "8bffa89bb46d",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop o",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-09T14:54:05+00:00",
-      "scrapedAt": "2026-12-17T14:57:59.061084+00:00"
-    },
-    {
-      "id": "f72073fbb012",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same ti",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T09:40:09+00:00",
-      "scrapedAt": "2026-12-17T14:57:59.038726+00:00"
-    },
-    {
-      "id": "780f806f09c5",
-      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predef",
-      "url": "https://arxiv.org/abs/2612.23041",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181800+00:00"
-    },
-    {
-      "id": "bdcbefdc3510",
-      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, co",
-      "url": "https://arxiv.org/abs/2612.23020",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181655+00:00"
-    },
-    {
-      "id": "b30f5fceff2a",
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and wha",
-      "url": "https://arxiv.org/abs/2612.23011",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181534+00:00"
-    },
-    {
-      "id": "9db4a9eff5cb",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action,",
-      "url": "https://arxiv.org/abs/2612.22997",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181395+00:00"
-    },
-    {
-      "id": "6464ea19beb2",
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These app",
-      "url": "https://arxiv.org/abs/2612.22994",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181264+00:00"
-    },
-    {
-      "id": "9adab7c63dc3",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task",
-      "url": "https://arxiv.org/abs/2612.22981",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181141+00:00"
-    },
-    {
-      "id": "a301dbcae8f4",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne",
-      "url": "https://arxiv.org/abs/2612.22969",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.181021+00:00"
-    },
-    {
-      "id": "84d6e10b1978",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented gen",
-      "url": "https://arxiv.org/abs/2612.22966",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00-05:00",
-      "scrapedAt": "2026-12-16T18:46:29.180877+00:00"
-    },
-    {
-      "id": "dde77097629d",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T03:42:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.641081+00:00"
-    },
-    {
-      "id": "e6e5333c2bf5",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.641014+00:00"
-    },
-    {
-      "id": "9733d5e289f9",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T15:34:04+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.640940+00:00"
-    },
-    {
-      "id": "63e7626a4728",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T15:54:58+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.640869+00:00"
-    },
-    {
-      "id": "20aa60753903",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T17:39:53+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.640789+00:00"
-    },
-    {
-      "id": "30425e32d496",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T18:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.640694+00:00"
-    },
-    {
-      "id": "991797d075e8",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.569858+00:00"
-    },
-    {
-      "id": "2698f3451717",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:28.569719+00:00"
-    },
-    {
-      "id": "cc6d3e1dfc0d",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:27.698749+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "331df55f125f",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T13:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:27.347034+00:00"
-    },
-    {
-      "id": "2d1e65c598c2",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T13:30:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:27.344080+00:00"
-    },
-    {
-      "id": "3987f4a3c60d",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the lat",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "scrapedAt": "2026-12-16T18:46:27.343049+00:00"
     }
   ]
 }
