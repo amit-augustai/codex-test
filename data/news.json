@@ -1,6 +1,146 @@
 {
-  "lastUpdated": "2026-12-26T14:48:17.904282+00:00",
+  "lastUpdated": "2026-12-27T15:14:00.294827+00:00",
   "articles": [
+    {
+      "id": "bf6977a738ae",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "summary": "Score: 154 points",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-25T19:23:56+00:00",
+      "scrapedAt": "2026-12-27T15:13:22.664933+00:00"
+    },
+    {
+      "id": "54cf29d032bc",
+      "title": "OSAI Defense",
+      "summary": "Score: 152 points",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-27T04:16:32+00:00",
+      "scrapedAt": "2026-12-27T15:13:22.312757+00:00"
+    },
+    {
+      "id": "027d12cb85be",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": "Score: 210 points",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-26T17:35:31+00:00",
+      "scrapedAt": "2026-12-27T15:13:21.755826+00:00"
+    },
+    {
+      "id": "fe5bc0f37df7",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "Score: 253 points",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-26T06:07:48+00:00",
+      "scrapedAt": "2026-12-27T15:13:21.503786+00:00"
+    },
+    {
+      "id": "66da1a2338e0",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "Score: 1109 points",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-26T16:19:19+00:00",
+      "scrapedAt": "2026-12-27T15:13:21.347875+00:00"
+    },
+    {
+      "id": "741113c2deb5",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "summary": "Score: 12 points",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-26T16:54:35+00:00",
+      "scrapedAt": "2026-12-27T15:13:21.096240+00:00"
+    },
+    {
+      "id": "257103db8489",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Score: 91 points",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-27T04:46:00+00:00",
+      "scrapedAt": "2026-12-27T15:13:21.045018+00:00"
+    },
+    {
+      "id": "a4f48833be39",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "Score: 275 points",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-27T09:16:39+00:00",
+      "scrapedAt": "2026-12-27T15:13:20.505580+00:00"
+    },
+    {
+      "id": "3132dcf3afe0",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "summary": "Score: 17 points",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-24T12:27:54+00:00",
+      "scrapedAt": "2026-12-27T15:13:20.405258+00:00"
+    },
+    {
+      "id": "3df3c1aa3539",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Score: 13 points",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "category": "product",
+      "publishedAt": "2026-12-27T13:29:24+00:00",
+      "scrapedAt": "2026-12-27T15:13:20.094100+00:00"
+    },
+    {
+      "id": "751c0e4e6509",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-27T10:30:00+00:00",
+      "scrapedAt": "2026-12-27T15:13:19.740362+00:00"
+    },
+    {
+      "id": "0283fc45c762",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired - AI",
+      "category": "product",
+      "publishedAt": "2026-12-27T11:00:00+00:00",
+      "scrapedAt": "2026-12-27T15:13:19.740303+00:00"
+    },
+    {
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-26T18:25:12+00:00",
+      "scrapedAt": "2026-12-27T15:13:19.500760+00:00"
+    },
+    {
+      "id": "ddbd6ee56622",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-26T21:30:32+00:00",
+      "scrapedAt": "2026-12-27T15:13:19.500700+00:00"
+    },
     {
       "id": "40a41c0885aa",
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -1210,206 +1350,6 @@
       "category": "research",
       "publishedAt": "2026-12-21T14:00:00+00:00",
       "scrapedAt": "2026-12-21T17:44:39.944576+00:00"
-    },
-    {
-      "id": "6a9c51e6a052",
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "summary": "Score: 26 points",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-12-20T07:51:46+00:00",
-      "scrapedAt": "2026-12-20T14:12:32.911341+00:00"
-    },
-    {
-      "id": "0d8fc070db2e",
-      "title": "City Wikis could make the internet kinda fun again",
-      "summary": "Score: 317 points",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-12-18T18:47:10+00:00",
-      "scrapedAt": "2026-12-20T14:12:32.862397+00:00"
-    },
-    {
-      "id": "5561e2b5ffae",
-      "title": "Don't pay Claude API rates",
-      "summary": "Score: 850 points",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-12-19T22:47:07+00:00",
-      "scrapedAt": "2026-12-20T14:12:32.818702+00:00"
-    },
-    {
-      "id": "0e490c467cfd",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "summary": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.<p>As a side effect and to my surprise, the document assumed to be the 1",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-12-17T02:15:52+00:00",
-      "scrapedAt": "2026-12-20T14:12:32.193106+00:00"
-    },
-    {
-      "id": "e639f4ce2008",
-      "title": "Block Anthropic traffic from your websites",
-      "summary": "Score: 324 points",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "category": "product",
-      "publishedAt": "2026-12-20T12:37:23+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.819383+00:00"
-    },
-    {
-      "id": "943315100937",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T18:16:09+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615867+00:00"
-    },
-    {
-      "id": "1986583a9a7d",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T18:42:51+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615829+00:00"
-    },
-    {
-      "id": "d88ed2dde01c",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-17T21:19:42+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615791+00:00"
-    },
-    {
-      "id": "a605e6a4c660",
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-18T10:30:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615748+00:00"
-    },
-    {
-      "id": "bfc8e119ada5",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-18T11:00:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615707+00:00"
-    },
-    {
-      "id": "86eee2303e84",
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-18T12:00:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615660+00:00"
-    },
-    {
-      "id": "433dc736f7fe",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615617+00:00"
-    },
-    {
-      "id": "8c7c3223df6a",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T11:00:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615572+00:00"
-    },
-    {
-      "id": "bb4ffe9c3d4b",
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T13:00:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615523+00:00"
-    },
-    {
-      "id": "0b30e2651afa",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired - AI",
-      "category": "product",
-      "publishedAt": "2026-12-20T10:30:00+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.615461+00:00"
-    },
-    {
-      "id": "d66321bf5f66",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in th",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T09:00:00-05:00",
-      "scrapedAt": "2026-12-20T14:12:31.562120+00:00"
-    },
-    {
-      "id": "7266f9ca1ce3",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T10:00:00-05:00",
-      "scrapedAt": "2026-12-20T14:12:31.561820+00:00"
-    },
-    {
-      "id": "e3c49bf4f529",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge - AI",
-      "category": "product",
-      "publishedAt": "2026-12-20T06:59:15-05:00",
-      "scrapedAt": "2026-12-20T14:12:31.554249+00:00"
-    },
-    {
-      "id": "80b55bc7f09f",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T20:05:57+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.190470+00:00"
-    },
-    {
-      "id": "d833a9899808",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-19T20:43:28+00:00",
-      "scrapedAt": "2026-12-20T14:12:31.190414+00:00"
     }
   ]
 }
