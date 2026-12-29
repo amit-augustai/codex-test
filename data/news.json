@@ -1,6 +1,207 @@
 {
-  "lastUpdated": "2026-12-28T18:49:51.994649+00:00",
+  "lastUpdated": "2026-12-29T16:21:26.460442+00:00",
   "articles": [
+    {
+      "id": "e6d52a3a50b3",
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "summary": "arXiv:2612.41627v1 Announce Type: new Abstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candida",
+      "url": "https://arxiv.org/abs/2612.41627",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382730+00:00"
+    },
+    {
+      "id": "6eb69d68c423",
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to ide",
+      "url": "https://arxiv.org/abs/2612.41617",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382666+00:00"
+    },
+    {
+      "id": "7352c920f678",
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in rea",
+      "url": "https://arxiv.org/abs/2612.41603",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382591+00:00"
+    },
+    {
+      "id": "8d579fe15505",
+      "title": "A Tractable Circuit Zoo",
+      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has be",
+      "url": "https://arxiv.org/abs/2612.41599",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382526+00:00"
+    },
+    {
+      "id": "62f82bcbbb59",
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble ",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382452+00:00"
+    },
+    {
+      "id": "3e4a64ede71d",
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally re",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382375+00:00"
+    },
+    {
+      "id": "82dd29ec3018",
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382309+00:00"
+    },
+    {
+      "id": "2ade61581e59",
+      "title": "Penelope Chess: Two Paths to Victory",
+      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, ",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382238+00:00"
+    },
+    {
+      "id": "c86f322ee005",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a ",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2026-12-29T00:00:00-05:00",
+      "scrapedAt": "2026-12-29T16:20:30.382133+00:00"
+    },
+    {
+      "id": "3352176bbec7",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-28T20:33:01+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.859596+00:00"
+    },
+    {
+      "id": "25bb7aaa7797",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-28T21:27:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.859550+00:00"
+    },
+    {
+      "id": "299ab4d00e35",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-28T22:30:28+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.859502+00:00"
+    },
+    {
+      "id": "763a5727c95f",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-29T15:45:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.859454+00:00"
+    },
+    {
+      "id": "c169023a145a",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-29T16:05:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.859393+00:00"
+    },
+    {
+      "id": "95749477a11e",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.814641+00:00"
+    },
+    {
+      "id": "868e80f65a3f",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.814585+00:00"
+    },
+    {
+      "id": "b1d8e2fc810a",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.814376+00:00"
+    },
+    {
+      "id": "0309ae106787",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:29.282379+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "7b0d00980a43",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific co",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-21T19:26:41+00:00",
+      "scrapedAt": "2026-12-29T16:20:28.976044+00:00"
+    },
+    {
+      "id": "bee654405a56",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review - AI",
+      "category": "product",
+      "publishedAt": "2026-12-22T10:00:00+00:00",
+      "scrapedAt": "2026-12-29T16:20:28.975098+00:00"
+    },
     {
       "id": "4caaef13f233",
       "title": "Veda: The First AI Native Operating System Released v0.2.0",
@@ -1150,207 +1351,6 @@
       "category": "product",
       "publishedAt": "2026-12-15T08:24:23+00:00",
       "scrapedAt": "2026-12-23T15:38:35.109072+00:00"
-    },
-    {
-      "id": "6a96fc0bb1c9",
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely r",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-22T00:00:00-05:00",
-      "scrapedAt": "2026-12-22T15:41:55.861856+00:00"
-    },
-    {
-      "id": "25dd21c69453",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation g",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-22T00:00:00-05:00",
-      "scrapedAt": "2026-12-22T15:41:55.861773+00:00"
-    },
-    {
-      "id": "450b3ce98d98",
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews i",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-22T00:00:00-05:00",
-      "scrapedAt": "2026-12-22T15:41:55.861682+00:00"
-    },
-    {
-      "id": "9fcd5386513d",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-22T00:00:00-05:00",
-      "scrapedAt": "2026-12-22T15:41:55.861592+00:00"
-    },
-    {
-      "id": "9c5da6acef27",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T18:05:35+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281485+00:00"
-    },
-    {
-      "id": "6f44616415be",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T18:13:37+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281440+00:00"
-    },
-    {
-      "id": "6de10fd07aa2",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T19:30:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281371+00:00"
-    },
-    {
-      "id": "fcf6941f73a8",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T20:14:47+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281331+00:00"
-    },
-    {
-      "id": "f6c8b31ce80c",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T21:35:40+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281286+00:00"
-    },
-    {
-      "id": "5224544e093a",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T21:55:48+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281241+00:00"
-    },
-    {
-      "id": "29473197fd32",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-22T13:33:18+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281192+00:00"
-    },
-    {
-      "id": "924f50242fb9",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-22T15:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.281130+00:00"
-    },
-    {
-      "id": "95749477a11e",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.225134+00:00"
-    },
-    {
-      "id": "868e80f65a3f",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.225074+00:00"
-    },
-    {
-      "id": "b1d8e2fc810a",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-22T00:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:55.224809+00:00"
-    },
-    {
-      "id": "0309ae106787",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-21T16:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:54.695085+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "1b9ca41ad256",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-14T10:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:54.380689+00:00"
-    },
-    {
-      "id": "462d659d4dc2",
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . In October, I had a lovely yet unsettling phone call with Bri",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-14T18:07:49+00:00",
-      "scrapedAt": "2026-12-22T15:41:54.379854+00:00"
-    },
-    {
-      "id": "7b0d00980a43",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more than 250 scientific co",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-21T19:26:41+00:00",
-      "scrapedAt": "2026-12-22T15:41:54.363166+00:00"
-    },
-    {
-      "id": "bee654405a56",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review - AI",
-      "category": "product",
-      "publishedAt": "2026-12-22T10:00:00+00:00",
-      "scrapedAt": "2026-12-22T15:41:54.362200+00:00"
     }
   ]
 }
