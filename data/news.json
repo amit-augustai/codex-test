@@ -1,6 +1,208 @@
 {
-  "lastUpdated": "2026-12-31T16:10:59.071792+00:00",
+  "lastUpdated": "2027-01-01T16:30:48.286855+00:00",
   "articles": [
+    {
+      "id": "49d54bb7a865",
+      "title": "Scaling Predictive Coding to Large Language Models",
+      "summary": "arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a mini",
+      "url": "https://arxiv.org/abs/2612.49276",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095798+00:00"
+    },
+    {
+      "id": "4187b8e7f287",
+      "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+      "summary": "arXiv:2612.49263v1 Announce Type: new Abstract: How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using ",
+      "url": "https://arxiv.org/abs/2612.49263",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095673+00:00"
+    },
+    {
+      "id": "19b7574eec60",
+      "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "summary": "arXiv:2612.49254v1 Announce Type: new Abstract: Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading",
+      "url": "https://arxiv.org/abs/2612.49254",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095555+00:00"
+    },
+    {
+      "id": "9a7460883106",
+      "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "summary": "arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question ",
+      "url": "https://arxiv.org/abs/2612.49238",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095414+00:00"
+    },
+    {
+      "id": "4b1663959ec4",
+      "title": "The Value of Feedback in Measuring Model Regressions",
+      "summary": "arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probab",
+      "url": "https://arxiv.org/abs/2612.49212",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095279+00:00"
+    },
+    {
+      "id": "7a8e2205cfe8",
+      "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+      "summary": "arXiv:2612.49175v1 Announce Type: new Abstract: Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires",
+      "url": "https://arxiv.org/abs/2612.49175",
+      "source": "arXiv - Machine Learning",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:52.095158+00:00"
+    },
+    {
+      "id": "7db06fe628ad",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a popula",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804860+00:00"
+    },
+    {
+      "id": "2ef16a42fbb9",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its eviden",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804754+00:00"
+    },
+    {
+      "id": "fc2a66b37983",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decod",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804636+00:00"
+    },
+    {
+      "id": "d0ed20785ed4",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The works",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804517+00:00"
+    },
+    {
+      "id": "148b40c59b23",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, sys",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804410+00:00"
+    },
+    {
+      "id": "7cf1f3bc2b72",
+      "title": "On the reliability of introspective self-reports in language models",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communica",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804296+00:00"
+    },
+    {
+      "id": "4586ec97460e",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model ",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804172+00:00"
+    },
+    {
+      "id": "da2ba2a3b55f",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as me",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.804053+00:00"
+    },
+    {
+      "id": "35cc5a79b8ca",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tamperin",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.803945+00:00"
+    },
+    {
+      "id": "c11275159aa2",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, ",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv - AI",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00-05:00",
+      "scrapedAt": "2027-01-01T16:29:51.803792+00:00"
+    },
+    {
+      "id": "cc29d2aa4a16",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-31T18:30:00+00:00",
+      "scrapedAt": "2027-01-01T16:29:51.451221+00:00"
+    },
+    {
+      "id": "6399d2c29093",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch - AI",
+      "category": "product",
+      "publishedAt": "2026-12-31T19:27:58+00:00",
+      "scrapedAt": "2027-01-01T16:29:51.451135+00:00"
+    },
+    {
+      "id": "68f78e444117",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "scrapedAt": "2027-01-01T16:29:50.565117+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
+    },
+    {
+      "id": "659b5fc02768",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "category": "research",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "scrapedAt": "2027-01-01T16:29:50.565094+00:00",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+    },
     {
       "id": "6394ccc4669b",
       "title": "Attention Residuals Work Better with Whole Transformer Blocks",
@@ -1148,208 +1350,6 @@
       "publishedAt": "2026-12-18T16:00:00+00:00",
       "scrapedAt": "2026-12-26T14:47:20.812890+00:00",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "394972294821",
-      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-      "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correc",
-      "url": "https://arxiv.org/abs/2612.39913",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911802+00:00"
-    },
-    {
-      "id": "6dc2cb51a4f9",
-      "title": "Learning with Erasures",
-      "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained ",
-      "url": "https://arxiv.org/abs/2612.39885",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911709+00:00"
-    },
-    {
-      "id": "0bc8a1629942",
-      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
-      "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations",
-      "url": "https://arxiv.org/abs/2612.39875",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911620+00:00"
-    },
-    {
-      "id": "e536ecb70630",
-      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-      "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to",
-      "url": "https://arxiv.org/abs/2612.39832",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911524+00:00"
-    },
-    {
-      "id": "fb5877ed2f08",
-      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
-      "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientatio",
-      "url": "https://arxiv.org/abs/2612.39812",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911419+00:00"
-    },
-    {
-      "id": "c97f2cd2660b",
-      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
-      "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models",
-      "url": "https://arxiv.org/abs/2612.39772",
-      "source": "arXiv - Machine Learning",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.911307+00:00"
-    },
-    {
-      "id": "f8b3d90c4d93",
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its asses",
-      "url": "https://arxiv.org/abs/2612.39937",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.608381+00:00"
-    },
-    {
-      "id": "619c2c5a512b",
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended w",
-      "url": "https://arxiv.org/abs/2612.39907",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.608291+00:00"
-    },
-    {
-      "id": "fbd543afd801",
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the c",
-      "url": "https://arxiv.org/abs/2612.39857",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.608215+00:00"
-    },
-    {
-      "id": "e9ce622278e1",
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gat",
-      "url": "https://arxiv.org/abs/2612.39856",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.608128+00:00"
-    },
-    {
-      "id": "2e27a0845a7b",
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is su",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.608044+00:00"
-    },
-    {
-      "id": "76d9dadb921c",
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain la",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.607938+00:00"
-    },
-    {
-      "id": "ba336cfc5a49",
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) report",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.607866+00:00"
-    },
-    {
-      "id": "43b287d6b5f8",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for me",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.607797+00:00"
-    },
-    {
-      "id": "d78577a5b7d4",
-      "title": "Safe Automated Research",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment rese",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.607717+00:00"
-    },
-    {
-      "id": "04c1799b1c23",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we a",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv - AI",
-      "category": "research",
-      "publishedAt": "2026-12-25T00:00:00-05:00",
-      "scrapedAt": "2026-12-25T15:35:10.607607+00:00"
-    },
-    {
-      "id": "92405b384c61",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-24T16:01:28+00:00",
-      "scrapedAt": "2026-12-25T15:35:10.026458+00:00"
-    },
-    {
-      "id": "f723da147028",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch - AI",
-      "category": "product",
-      "publishedAt": "2026-12-24T22:32:42+00:00",
-      "scrapedAt": "2026-12-25T15:35:10.026382+00:00"
-    },
-    {
-      "id": "68f78e444117",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "scrapedAt": "2026-12-25T15:35:09.163008+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
-    },
-    {
-      "id": "659b5fc02768",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI Blog",
-      "category": "research",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "scrapedAt": "2026-12-25T15:35:09.162989+00:00",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
     }
   ]
 }
